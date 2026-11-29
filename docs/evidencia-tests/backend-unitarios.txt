@@ -1,0 +1,9 @@
+Backend — tests unitarios (pnpm test, Jest)
+Ejecutado: 24/11/2026 16:02
+
+
+Test Suites: 6 passed, 6 total
+Tests:       30 passed, 30 total
+Snapshots:   0 total
+Time:        10.341 s, estimated 14 s
+Ran all test suites.
